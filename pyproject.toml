@@ -1,0 +1,22 @@
+[project]
+name = "go"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+license = "LicenseRef-Repository-Attribution"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Andre Ekespong", email = "andre.ekespong@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+go = "go:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "src/python"
